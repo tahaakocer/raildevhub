@@ -36,7 +36,7 @@ const Navbar: React.FC = () => {
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-2 flex-shrink-0 text-xl font-bold text-slate-800 dark:text-white">
             <LogoIcon className="h-8 w-8 text-sky-500" />
-            <span>RailDevHub</span>
+            <span>RailDevHub (Unofficial)</span>
           </Link>
           <div className="flex items-center">
             <nav className="hidden md:flex items-center space-x-2">

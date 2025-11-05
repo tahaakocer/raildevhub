@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
               <span>RailDevHub</span>
             </Link>
             <p className="text-sm text-slate-600 dark:text-slate-400">
-              A specialized team of 15 experts dedicated to revolutionizing the railway industry with cutting-edge digital solutions.
+            "Disclaimer: This is an unofficial example site built for educational purposes within our team. The original design is the property of raildevhub.pia-team.com"
             </p>
           </div>
 
